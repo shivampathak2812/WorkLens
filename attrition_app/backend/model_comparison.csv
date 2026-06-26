@@ -1,0 +1,5 @@
+Model,Accuracy,Precision (Yes),Recall (Yes),F1 (Yes),ROC-AUC,CV F1 (Generalization)
+Random Forest (Base),0.8435,0.5455,0.1277,0.2069,0.789,0.3158
+Random Forest (Optimized),0.7993,0.3571,0.3191,0.3371,0.7368,0.9057
+XGBoost (Base),0.8605,0.6875,0.234,0.3492,0.775,0.4669
+XGBoost (Optimized),0.8265,0.45,0.383,0.4138,0.7505,0.9194
